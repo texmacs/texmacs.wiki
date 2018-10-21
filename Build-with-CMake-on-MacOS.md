@@ -1,0 +1,27 @@
+## Preparation
+
+```
+# install clang(xcode) and other necessary dependencies
+
+# install qt
+brew install qt
+echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.zshrc
+brew link qt --force
+
+# install guile 1.8
+git clone git@github.com:texmacs/homebrew.git
+cd homebrew
+brew install guile@1.8.rb
+```
+
+## Compiling
+```
+git clone git@github.com:texmacs/texmacs.git
+cd texmacs
+mkdir build && cd build
+
+cmake ..  # many build options can be specified here
+
+make -j8
+make install
+```
