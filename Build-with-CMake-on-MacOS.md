@@ -5,7 +5,8 @@
 
 # install qt
 brew install qt
-echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.zshrc
+# WARN: oh-my-zsh users, please change the next command line
+echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
 brew link qt --force
 
 # install guile 1.8
