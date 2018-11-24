@@ -14,6 +14,8 @@ git clone git@github.com:texmacs/homebrew.git
 cd homebrew
 brew install guile@1.8.rb
 ```
+## Qt
+Qt 5 is for developing only. Please use Qt 4, how to install: https://github.com/cartr/homebrew-qt4 .
 
 ## Compiling
 ```
