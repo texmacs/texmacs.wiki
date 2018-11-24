@@ -28,3 +28,9 @@ cmake ..  # many build options can be specified here
 make -j8
 make install
 ```
+
+## CMake Options
+### How to Use Qt4
+```
+cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..
+```
