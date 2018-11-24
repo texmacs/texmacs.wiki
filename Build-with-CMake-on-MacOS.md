@@ -3,11 +3,7 @@
 ```
 # install clang(xcode) and other necessary dependencies
 
-# install qt
-brew install qt
-# WARN: oh-my-zsh users, please change the next command line
-echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
-brew link qt --force
+
 
 # install guile 1.8
 git clone git@github.com:texmacs/homebrew.git
@@ -17,13 +13,22 @@ brew install guile@1.8.rb
 ## Qt
 Qt 5 is for developing only. Please use Qt 4, how to install: https://github.com/cartr/homebrew-qt4 .
 
+For Qt 5:
+
+```
+brew install qt
+# WARN: oh-my-zsh users, please change the next command line
+echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
+brew link qt --force
+```
+
 ## Compiling
 ```
 git clone git@github.com:texmacs/texmacs.git
 cd texmacs
 mkdir build && cd build
 
-cmake ..  # many build options can be specified here
+cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..  ## Correct the qmake path by yourself
 
 make -j8
 make install
@@ -34,6 +39,11 @@ make install
 ```
 cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..
 ```
+### How to Use Qt5
+```
+cmake .. -DTEXMACS_GUI=Qt
+```
+
 ### How to Customize Installation
 ```
 cmake -DCMAKE_INSTALL_PREFIX=$HOME/software ..
