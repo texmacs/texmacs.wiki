@@ -34,3 +34,7 @@ make install
 ```
 cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..
 ```
+### How to Customize Installation
+```
+cmake -DCMAKE_INSTALL_PREFIX=$HOME/software ..
+```
