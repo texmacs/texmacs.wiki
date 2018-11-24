@@ -14,6 +14,13 @@ brew install guile@1.8.rb
 ### Qt
 Qt 5 is for developing only. Please use Qt 4, how to install: https://github.com/cartr/homebrew-qt4 .
 
+For Qt 4:
+```
+brew tap cartr/qt4
+brew tap-pin cartr/qt4
+brew install qt@4  // will link qt
+```
+
 For Qt 5:
 
 ```
@@ -22,6 +29,8 @@ brew install qt
 echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
 brew link qt --force
 ```
+
+> NOTICE: You'd better link the specific qt before using it. Otherwise, you have to find the correct cmake options to specify a specific Qt installation.
 
 ## Compiling
 ```
