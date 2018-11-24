@@ -30,7 +30,7 @@ echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
 brew link qt --force
 ```
 
-> NOTICE: You'd better link the specific qt before using it. Otherwise, you have to find the correct cmake options to specify a specific Qt installation.
+> NOTICE: You'd better link the specific qt before using it. Otherwise, you have to find the correct cmake options to specify a specific Qt installation. To link Qt4, `brew link qt@4`. To link Qt5, `brew link qt --force`.
 
 ## Compiling
 ```
