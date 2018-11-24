@@ -26,7 +26,6 @@ For Qt 5:
 ```
 brew install qt
 # WARN: oh-my-zsh users, please change the next command line
-echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
 brew link qt --force
 ```
 
@@ -38,7 +37,7 @@ git clone git@github.com:texmacs/texmacs.git
 cd texmacs
 mkdir build && cd build
 
-cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..  ## Correct the qmake path by yourself
+cmake ..  ## Correct the qmake path by -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake
 
 make -j8
 make install
