@@ -37,11 +37,13 @@ git clone git@github.com:texmacs/texmacs.git
 cd texmacs
 mkdir build && cd build
 
-cmake ..  ## Correct the qmake path by -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake
+cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..  ## Correct the qmake path by -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake
 
 make -j8
 make install
 ```
+
+The `TeXmacs.app` will be prepared at `build/TeXmacs.app`. You may launch it in the File Browser or using Alfred.
 
 ## CMake Options
 ### How to Use Qt4
