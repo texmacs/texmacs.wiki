@@ -59,8 +59,3 @@ brew unlink qt@4
 brew link qt
 cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources -DTEXMACS_GUI=Qt ..
 ```
-
-### How to Customize Installation
-```
-cmake -DCMAKE_INSTALL_PREFIX=$HOME/software ..
-```
