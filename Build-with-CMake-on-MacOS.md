@@ -37,7 +37,7 @@ git clone git@github.com:texmacs/texmacs.git
 cd texmacs
 mkdir build && cd build
 
-cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..  ## Correct the qmake path by -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake
+cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..
 
 make -j8
 make install
@@ -48,11 +48,16 @@ The `TeXmacs.app` will be prepared at `build/TeXmacs.app`. You may launch it in 
 ## CMake Options
 ### How to Use Qt4
 ```
-cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake ..
+brew unlink qt
+brew link qt@4
+cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..
 ```
 ### How to Use Qt5
 ```
-cmake .. -DTEXMACS_GUI=Qt
+
+brew unlink qt@4
+brew link qt
+cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources -DTEXMACS_GUI=Qt ..
 ```
 
 ### How to Customize Installation
