@@ -56,6 +56,6 @@ cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake -DCMAKE_INS
 ```
 
 brew unlink qt@4
-brew link qt
+brew link qt --force
 cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources -DTEXMACS_GUI=Qt ..
 ```
