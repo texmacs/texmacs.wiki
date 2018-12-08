@@ -15,10 +15,10 @@ brew install guile@1.8.rb
 Qt 5 is for developing only. Please use Qt 4, how to install: https://github.com/cartr/homebrew-qt4 .
 
 For Qt 4:
-```
+``` bash
 brew tap cartr/qt4
 brew tap-pin cartr/qt4
-brew install qt@4  // will link qt
+brew install qt@4  # will link qt
 ```
 
 For Qt 5:
