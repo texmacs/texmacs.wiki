@@ -1,4 +1,4 @@
-# What is GNU/TeXmacs?
+# What is GNU TeXmacs?
 
 see: http://www.texmacs.org
 
