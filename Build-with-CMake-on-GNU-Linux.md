@@ -14,5 +14,5 @@ mkdir build && cd build
 cmake ..  # many build options can be specified here
 
 make -j8
-make install
+sudo make install
 ```
