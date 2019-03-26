@@ -59,3 +59,18 @@ brew unlink qt@4
 brew link qt --force
 cmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources -DTEXMACS_GUI=Qt ..
 ```
+
+## Extra
+
+```
+# Execute the following commands in order to make an application-bundle.
+#
+cp -iRp ../src/Plugins/Cocoa/English.lproj ./TeXmacs.app/Contents/Resources/
+cp -ip ../packages/macos/TeXmacs.icns ./TeXmacs.app/Contents/Resources/
+cp -ip ../packages/macos/TeXmacs-document.icns ./TeXmacs.app/Contents/Resources/
+cp -ip ../packages/macos/PkgInfo ./TeXmacs.app/Contents/
+cp -fp ../packages/macos/Info.plist.in ./TeXmacs.app/Contents/Info.plist
+perl -pi -e 's/\@DEVEL_VERSION\@/1.99.9/g' ./TeXmacs.app/Contents/Info.plist
+perl -pi -e 's/\@SVNREV\@//g' ./TeXmacs.app/Contents/Info.plist
+######################################## 
+```
