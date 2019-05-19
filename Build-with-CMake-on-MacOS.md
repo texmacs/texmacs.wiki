@@ -8,6 +8,7 @@
 ### install guile 1.8
 ```
 git clone git@github.com:texmacs/homebrew.git
+# or use https: https://github.com/texmacs/guile.git
 cd homebrew
 brew install guile@1.8.rb
 ```
