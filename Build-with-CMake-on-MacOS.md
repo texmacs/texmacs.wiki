@@ -2,6 +2,10 @@
 
 
 ### install clang(xcode) and other necessary dependencies
+Freetype:
+```
+brew install freetype
+```
 
 
 
