@@ -54,7 +54,7 @@ The `TeXmacs.app` will be prepared at `build/TeXmacs.app`. You may launch it in 
 ```
 brew unlink qt
 brew link qt@4
-cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_5/bin/qmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..
+cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_6/bin/qmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..
 ```
 ### How to Use Qt5
 ```
