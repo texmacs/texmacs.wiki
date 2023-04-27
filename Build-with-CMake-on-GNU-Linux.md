@@ -29,7 +29,7 @@
   tar xf guile-1.8.8.tar.gz
   cd guile-1.8.8
   wget https://raw.githubusercontent.com/slowphil/mingw-w64-guile1.8/master/guile-1.8.8-configure.patch
-  patch -p1 guile-1.8.8-configure.patch
+  patch -p1 < guile-1.8.8-configure.patch
   ./configure --disable-static --disable-error-on-warning
   make
   sudo make install
