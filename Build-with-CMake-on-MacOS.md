@@ -48,3 +48,8 @@ brew unlink qt5 # optional
 brew link qt@4
 cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_6/bin/qmake -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources ..
 ```
+
+### How to use Qt5 on macOS M1
+```
+cmake ..  -DCMAKE_INSTALL_PREFIX=~/software -DQT_QMAKE_EXECUTABLE=/opt/homebrew/Cellar/qt@5/5.15.10_1/bin/qmake -DTEXMACS_GUI=Qt
+```
