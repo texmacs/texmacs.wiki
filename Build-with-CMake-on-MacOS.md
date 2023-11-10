@@ -51,5 +51,5 @@ cmake -DQT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt@4/4.8.7_6/bin/qmake -DCMAKE_INS
 
 ### How to use Qt5 on macOS M1
 ```
-cmake ..  -DCMAKE_INSTALL_PREFIX=~/software -DTEXMACS_GUI=Qt
+cmake .. -DTEXMACS_GUI=Qt -DCMAKE_INSTALL_PREFIX=./TeXmacs.app/Contents/Resources
 ```
